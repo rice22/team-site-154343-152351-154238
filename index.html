@@ -5,6 +5,10 @@
   <title>Team Site</title>
   <style>
     body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
+    .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 12px; }
+    .intern-card { border: 1px solid #ddd; border-radius: 6px; padding: 12px 16px; background-color: #fafafa; }
+    .intern-card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .intern-card p { margin: 4px 0; font-size: 0.92rem; }
     footer { margin-top: 32px; padding-top: 12px; border-top: 1px solid #ccc; font-size: 0.9rem; color: #555; }
   </style>
 </head>
@@ -16,13 +20,25 @@
     <h2>Project Overview</h2>
     <p>Team collaboration repository for interns 154343, 152351, and 154238.</p>
   </section>
-  <section id="team">
-    <h2>Intern Team Roster</h2>
-    <ul>
-      <li><strong>Chrysdale Lamiel Soltes</strong> (ID: 154343) — Header &amp; Overview</li>
-      <li><strong>Nicole</strong> (ID: 152351) — Team Roster</li>
-      <li><strong>Jamie</strong> (ID: 154238) — Layout Styling &amp; Footer</li>
-    </ul>
+  <section id="team" aria-labelledby="team-heading">
+    <h2 id="team-heading">Intern Team Roster</h2>
+    <div class="team-grid">
+      <article class="intern-card">
+        <h3>Chrysdale Lamiel Soltes</h3>
+        <p><strong>ID:</strong> 154343</p>
+        <p><strong>Focus:</strong> Header &amp; Overview</p>
+      </article>
+      <article class="intern-card">
+        <h3>Nicole Jade B. Macalalad</h3>
+        <p><strong>ID:</strong> 152351</p>
+        <p><strong>Focus:</strong> Team Roster</p>
+      </article>
+      <article class="intern-card">
+        <h3>Jamie</h3>
+        <p><strong>ID:</strong> 154238</p>
+        <p><strong>Focus:</strong> Layout Styling &amp; Footer</p>
+      </article>
+    </div>
   </section>
   <footer>
     <p>&copy; 2026 B&amp;B Tech Group Interns — Team 154343-152351-154238</p>
